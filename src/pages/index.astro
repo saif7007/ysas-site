@@ -102,6 +102,10 @@
     .quote blockquote span{color:var(--accent)}
     .quote cite{display:block;margin-top:16px;color:var(--muted);font-style:normal;font-size:.95rem;letter-spacing:.08em;text-transform:uppercase}
     .tag b{color:var(--accent);font-weight:800}
+    .project{border-color:rgba(46,229,157,.35)}
+    .project .badge{display:inline-block;font-size:.72rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#0b0f0d;background:var(--accent);padding:3px 10px;border-radius:999px;margin-bottom:10px}
+    .project .tags{list-style:none;display:flex;flex-wrap:wrap;gap:8px;padding:0;margin:12px 0 0}
+    .project .tags li{font-size:.78rem;color:var(--muted);border:1px solid var(--line);padding:3px 10px;border-radius:999px}
     footer{border-top:1px solid var(--line);padding:28px 0;color:var(--muted);font-size:.9rem}
     @media(max-width:640px){nav a:not(.btn){display:none}}
   </style>
@@ -153,7 +157,13 @@
         <h2>Selected work</h2>
         <p class="sub">A look at what we have built and the engineer behind it.</p>
         <div class="grid">
-          <article class="card"><h3>Hotel management application</h3><p>Rooms, bookings, guests and operations in one system, built for day-to-day hotel use.</p></article>
+          <article class="card project">
+            <span class="badge">Live demo</span>
+            <h3>Royal Bliss Hotels &mdash; Hotel Management Suite</h3>
+            <p>A complete hotel management system we built: rooms and bookings, check-in and check-out, guests, billing and invoices, restaurant POS, staff shifts and reports, with role-based access for owners, managers and reception.</p>
+            <ul class="tags"><li>React</li><li>Spring Boot</li><li>PostgreSQL</li><li>Docker</li></ul>
+            <p style="margin-top:14px"><a class="btn" href="https://royalbliss.ysas.in/" rel="noopener">Open the live demo &rarr;</a></p>
+          </article>
           <article class="card"><h3>Founder portfolio</h3><p>Production full-stack work across React, Node and SQL/MongoDB.</p><p style="margin-top:10px"><a href="https://saifkhan.ysas.in/" rel="noopener">View Saif Khan's portfolio &rarr;</a></p></article>
         </div>
       </div>
