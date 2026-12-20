@@ -97,6 +97,10 @@
     summary{cursor:pointer;font-weight:600}
     details p{color:var(--muted);margin-top:10px}
     .contact{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+    .quote{text-align:center;padding:72px 0;background:radial-gradient(ellipse at center,rgba(46,229,157,.08),transparent 70%)}
+    .quote blockquote{font-size:clamp(1.4rem,3.2vw,2.2rem);line-height:1.35;font-weight:700;letter-spacing:-.01em;max-width:760px;margin:0 auto}
+    .quote blockquote span{color:var(--accent)}
+    .quote cite{display:block;margin-top:16px;color:var(--muted);font-style:normal;font-size:.95rem;letter-spacing:.08em;text-transform:uppercase}
     footer{border-top:1px solid var(--line);padding:28px 0;color:var(--muted);font-size:.9rem}
     @media(max-width:640px){nav a:not(.btn){display:none}}
   </style>
@@ -164,6 +168,13 @@
           <div class="card step"><b>3</b><h3>Build</h3><p>Milestone delivery, so you see working software early.</p></div>
           <div class="card step"><b>4</b><h3>Launch and support</h3><p>Deployment, handover and ongoing support.</p></div>
         </div>
+      </div>
+    </section>
+
+    <section class="quote" aria-label="Our promise">
+      <div class="wrap">
+        <blockquote>&ldquo;Good software is quiet. It just works, so your business can be <span>loud</span>.&rdquo;</blockquote>
+        <cite>&mdash; YSAS</cite>
       </div>
     </section>
 
