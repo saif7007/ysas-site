@@ -10,7 +10,7 @@
 - Hosting, deployment, maintenance and support
 
 ## Featured work
-- Royal Bliss Hotels hotel management suite: rooms and bookings, check-in/out, guests, billing, restaurant POS, staff shifts and reports, role-based access. Stack: React, Spring Boot, PostgreSQL, Docker.
+- Royal Bliss Hotels hotel management suite: rooms and bookings, check-in/out, guests, billing, restaurant POS, staff shifts and reports, role-based access. Key features: full activity log of every staff action, shift-wise accounting down to every rupee.
 
 ## Process
 Discuss (free call) -> Quote (scope, timeline, price) -> Build (milestone delivery) -> Launch and support.
