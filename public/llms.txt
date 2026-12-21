@@ -1,0 +1,22 @@
+# YSAS
+
+> YSAS (Your Software, As a Solution) is a remote-first custom software development company in India, founded by Saif Khan. It builds web applications, management systems, API integrations and AI automation to each client's requirements.
+
+## Services
+- Custom web applications
+- Management systems (hotel, inventory, billing, CRM, ERP-style)
+- APIs and integrations
+- AI and automation
+- Hosting, deployment, maintenance and support
+
+## Featured work
+- Royal Bliss Hotels hotel management suite: rooms and bookings, check-in/out, guests, billing, restaurant POS, staff shifts and reports, role-based access. Stack: React, Spring Boot, PostgreSQL, Docker.
+
+## Process
+Discuss (free call) -> Quote (scope, timeline, price) -> Build (milestone delivery) -> Launch and support.
+
+## Contact
+- Website: https://ysas.in/
+- WhatsApp: +91 98077 45332
+- Email: admin.ysas@gmail.com
+- Founder: Saif Khan, https://saifkhan.ysas.in/
