@@ -78,7 +78,8 @@ import Base from '../layouts/Base.astro';
 </Fragment>
   <main id="main">
     <section class="hero" style="border-top:0">
-      <div class="wrap">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
         <span class="tag"><b>Y</b>our <b>S</b>oftware, <b>A</b>s a <b>S</b>olution</span>
         <h1>Software built exactly to <span>your requirements.</span></h1>
         <p class="lead">YSAS designs and builds web applications, management systems and automations for businesses, from idea to launch and support. Clear scope, milestone delivery, honest pricing.</p>
@@ -88,6 +89,54 @@ import Base from '../layouts/Base.astro';
           <a class="btn ghost" href="#work">See our work</a>
           <a class="btn ghost" href="https://wa.me/919807745332?text=Hi%20YSAS%2C%20I%20would%20like%20a%20quote%20for%20a%20software%20project.%0A%0AName%3A%0AProject%20type%20%28web%20app%20%2F%20management%20system%20%2F%20API%20%2F%20AI%20automation%29%3A%0ARequirements%3A%0ATimeline%3A%0ABudget%3A" rel="noopener" target="_blank">Chat on WhatsApp</a>
         </div>
+        </div>
+        <figure class="hero-art" aria-hidden="true">
+          <svg viewBox="0 0 520 440" xmlns="http://www.w3.org/2000/svg" role="img" focusable="false">
+            <defs>
+              <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="var(--accent)" stop-opacity=".55"/><stop offset="1" stop-color="var(--accent)" stop-opacity=".05"/></linearGradient>
+              <linearGradient id="g2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--accent)" stop-opacity=".9"/><stop offset="1" stop-color="var(--accent)" stop-opacity=".25"/></linearGradient>
+            </defs>
+            <!-- desktop window -->
+            <rect x="20" y="40" width="400" height="290" rx="14" fill="var(--panel)" stroke="var(--line)"/>
+            <rect x="20" y="40" width="400" height="34" rx="14" fill="var(--line)" opacity=".55"/>
+            <circle cx="42" cy="57" r="5" fill="var(--accent)"/><circle cx="60" cy="57" r="5" fill="var(--muted)" opacity=".6"/><circle cx="78" cy="57" r="5" fill="var(--muted)" opacity=".35"/>
+            <rect x="34" y="90" width="78" height="226" rx="8" fill="var(--bg)" opacity=".6"/>
+            <rect x="44" y="104" width="46" height="7" rx="3.5" fill="var(--accent)"/>
+            <rect x="44" y="128" width="58" height="6" rx="3" fill="var(--muted)" opacity=".5"/>
+            <rect x="44" y="148" width="50" height="6" rx="3" fill="var(--muted)" opacity=".4"/>
+            <rect x="44" y="168" width="56" height="6" rx="3" fill="var(--muted)" opacity=".4"/>
+            <rect x="44" y="188" width="42" height="6" rx="3" fill="var(--muted)" opacity=".3"/>
+            <rect x="126" y="90" width="82" height="52" rx="8" fill="url(#g1)" stroke="var(--line)"/>
+            <rect x="218" y="90" width="82" height="52" rx="8" fill="var(--bg)" opacity=".6" stroke="var(--line)"/>
+            <rect x="310" y="90" width="96" height="52" rx="8" fill="var(--bg)" opacity=".6" stroke="var(--line)"/>
+            <rect x="136" y="104" width="30" height="6" rx="3" fill="var(--text)" opacity=".8"/><rect x="136" y="120" width="52" height="9" rx="4" fill="var(--text)" opacity=".9"/>
+            <rect x="228" y="104" width="30" height="6" rx="3" fill="var(--muted)" opacity=".7"/><rect x="228" y="120" width="44" height="9" rx="4" fill="var(--accent)"/>
+            <rect x="320" y="104" width="30" height="6" rx="3" fill="var(--muted)" opacity=".7"/><rect x="320" y="120" width="60" height="9" rx="4" fill="var(--accent)" opacity=".7"/>
+            <rect x="126" y="156" width="280" height="160" rx="8" fill="var(--bg)" opacity=".6" stroke="var(--line)"/>
+            <g fill="url(#g2)">
+              <rect x="146" y="262" width="22" height="40" rx="3"/><rect x="180" y="238" width="22" height="64" rx="3"/><rect x="214" y="250" width="22" height="52" rx="3"/><rect x="248" y="214" width="22" height="88" rx="3"/><rect x="282" y="228" width="22" height="74" rx="3"/><rect x="316" y="192" width="22" height="110" rx="3"/><rect x="350" y="206" width="22" height="96" rx="3"/>
+            </g>
+            <path d="M146 232 C190 212 214 226 258 190 S330 176 376 168" fill="none" stroke="var(--text)" stroke-width="2" opacity=".75" stroke-linecap="round"/>
+            <circle cx="376" cy="168" r="4.5" fill="var(--text)"/>
+            <!-- phone -->
+            <rect x="340" y="150" width="150" height="270" rx="24" fill="var(--panel)" stroke="var(--accent)" stroke-opacity=".6" stroke-width="1.5"/>
+            <rect x="404" y="162" width="22" height="5" rx="2.5" fill="var(--line)"/>
+            <rect x="356" y="184" width="118" height="46" rx="10" fill="url(#g1)" stroke="var(--line)"/>
+            <rect x="368" y="196" width="40" height="6" rx="3" fill="var(--text)" opacity=".8"/><rect x="368" y="210" width="70" height="9" rx="4" fill="var(--text)" opacity=".9"/>
+            <g>
+              <rect x="356" y="244" width="118" height="34" rx="9" fill="var(--bg)" opacity=".6" stroke="var(--line)"/><circle cx="374" cy="261" r="7" fill="var(--accent)"/><rect x="388" y="253" width="52" height="6" rx="3" fill="var(--muted)" opacity=".7"/><rect x="388" y="265" width="36" height="5" rx="2.5" fill="var(--muted)" opacity=".4"/>
+              <rect x="356" y="288" width="118" height="34" rx="9" fill="var(--bg)" opacity=".6" stroke="var(--line)"/><circle cx="374" cy="305" r="7" fill="var(--accent)" opacity=".7"/><rect x="388" y="297" width="46" height="6" rx="3" fill="var(--muted)" opacity=".7"/><rect x="388" y="309" width="32" height="5" rx="2.5" fill="var(--muted)" opacity=".4"/>
+              <rect x="356" y="332" width="118" height="34" rx="9" fill="var(--bg)" opacity=".6" stroke="var(--line)"/><circle cx="374" cy="349" r="7" fill="var(--accent)" opacity=".5"/><rect x="388" y="341" width="56" height="6" rx="3" fill="var(--muted)" opacity=".7"/><rect x="388" y="353" width="40" height="5" rx="2.5" fill="var(--muted)" opacity=".4"/>
+            </g>
+            <rect x="372" y="388" width="86" height="20" rx="10" fill="var(--accent)"/>
+            <!-- code chip -->
+            <rect x="46" y="318" width="170" height="88" rx="12" fill="var(--panel)" stroke="var(--line)"/>
+            <text x="62" y="346" font-family="ui-monospace,Consolas,monospace" font-size="13" fill="var(--accent)">&lt;/&gt;</text>
+            <rect x="62" y="358" width="96" height="6" rx="3" fill="var(--muted)" opacity=".6"/>
+            <rect x="74" y="372" width="72" height="6" rx="3" fill="var(--text)" opacity=".7"/>
+            <rect x="74" y="386" width="108" height="6" rx="3" fill="var(--muted)" opacity=".4"/>
+          </svg>
+        </figure>
         <div class="facts"><span>Remote-first</span><span>Clients across India</span><span>Milestone delivery</span><span>Fixed or milestone pricing</span></div>
       </div>
     </section>
